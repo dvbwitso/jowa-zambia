@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://jowa-zambia.com/sitemap.xml
+
+# Disallow development and internal files
+Disallow: /_next/
+Disallow: /api/
+Disallow: /.well-known/
+
+# Allow important pages
+Allow: /jobs
+Allow: /consulting
+Allow: /auth
+Allow: /demo
+
+# Crawl delay
+Crawl-delay: 1
